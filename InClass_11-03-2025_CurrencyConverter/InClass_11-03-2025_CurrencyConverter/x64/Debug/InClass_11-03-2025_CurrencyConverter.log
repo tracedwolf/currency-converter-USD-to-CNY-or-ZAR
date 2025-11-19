@@ -1,0 +1,6 @@
+﻿  InClass_11-03-2025_CurrencyConverter.cpp
+C:\Users\twolfe4\source\repos\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter.cpp(35,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\twolfe4\source\repos\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter.cpp(42,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\twolfe4\source\repos\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter.cpp(62,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\twolfe4\source\repos\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter\InClass_11-03-2025_CurrencyConverter.cpp(69,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  InClass_11-03-2025_CurrencyConverter.vcxproj -> C:\Users\twolfe4\source\repos\InClass_11-03-2025_CurrencyConverter\x64\Debug\InClass_11-03-2025_CurrencyConverter.exe
